@@ -4372,6 +4372,20 @@
       "dateAdded": "2023-11-11T00:03:31.0000000Z"
     },
     {
+      "id": "76184",
+      "title": "Duel",
+      "year": 1971,
+      "overview": "Traveling businessman David Mann angers the driver of a rusty tanker while crossing the California desert. A simple trip turns deadly, as Mann struggles to stay on the road while the tanker plays cat and mouse with his life.",
+      "poster": "./data/posters/76184.jpg",
+      "imdb": "tt0067023",
+      "genres": [
+        "Action",
+        "Thriller",
+        "TV Movie"
+      ],
+      "dateAdded": "2026-12-06T14:10:39.0000000Z"
+    },
+    {
       "id": "50349",
       "title": "Dumbo",
       "year": 1941,
@@ -9158,6 +9172,19 @@
       "dateAdded": "2025-01-01T08:53:40.0000000Z"
     },
     {
+      "id": "76185",
+      "title": "The Last Duel",
+      "year": 2021,
+      "overview": "King Charles VI declares that Knight Jean de Carrouges settle his dispute with his squire, Jacques Le Gris, by challenging him to a duel.",
+      "poster": "./data/posters/76185.jpg",
+      "imdb": "tt4244994",
+      "genres": [
+        "Drama",
+        "History"
+      ],
+      "dateAdded": "2026-12-06T21:22:51.0000000Z"
+    },
+    {
       "id": "30270",
       "title": "The Last House on the Left",
       "year": 1972,
@@ -12849,6 +12876,20 @@
       "dateAdded": "2025-06-19T04:36:59.0000000Z"
     },
     {
+      "id": "76186",
+      "title": "Prey",
+      "year": 2022,
+      "overview": "When danger threatens her camp, the fierce and highly skilled Comanche warrior Naru sets out to protect her people. But the prey she stalks turns out to be a highly evolved alien predator with a technically advanced arsenal.",
+      "poster": "./data/posters/76186.jpg",
+      "imdb": "tt11866324",
+      "genres": [
+        "Thriller",
+        "Action",
+        "Science Fiction"
+      ],
+      "dateAdded": "2026-12-07T02:32:18.0000000Z"
+    },
+    {
       "id": "650",
       "title": "Pride & Prejudice",
       "year": 2005,
@@ -13312,16 +13353,16 @@
       "dateAdded": "2023-08-15T22:32:49.0000000Z"
     },
     {
-      "id": "644",
+      "id": "76183",
       "title": "Rebel Without a Cause",
       "year": 1955,
       "overview": "After moving to a new town, troublemaking teen Jim Stark is supposed to have a clean slate, although being the new kid in town brings its own problems. While searching for some stability, Stark forms a bond with a disturbed classmate, Plato, and falls for local girl Judy. However, Judy is the girlfriend of neighborhood tough, Buzz. When Buzz violently confronts Jim and challenges him to a drag race, the new kid's real troubles begin.",
-      "poster": "./data/posters/644.jpg",
+      "poster": "./data/posters/76183.jpg",
       "imdb": "tt0048545",
       "genres": [
         "Drama"
       ],
-      "dateAdded": "2023-08-15T22:08:35.0000000Z"
+      "dateAdded": "2026-12-07T07:41:03.0000000Z"
     },
     {
       "id": "50219",
@@ -15849,6 +15890,20 @@
         "History"
       ],
       "dateAdded": "2025-01-09T01:16:05.0000000Z"
+    },
+    {
+      "id": "76187",
+      "title": "The Suicide Squad",
+      "year": 2021,
+      "overview": "Supervillains Harley Quinn, Bloodsport, Peacemaker and a collection of nutty cons at Belle Reve prison join the super-secret, super-shady Task Force X as they are dropped off at the remote, enemy-infused island of Corto Maltese.",
+      "poster": "./data/posters/76187.jpg",
+      "imdb": "tt6334354",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Adventure"
+      ],
+      "dateAdded": "2026-12-07T15:51:42.0000000Z"
     },
     {
       "id": "770",
@@ -19252,5 +19307,5 @@
       "dateAdded": "2026-01-05T06:15:35.0000000Z"
     }
   ],
-  "lastGenerated": "2026-12-06T18:05:53.688Z"
+  "lastGenerated": "2026-12-07T23:10:10.112Z"
 }
