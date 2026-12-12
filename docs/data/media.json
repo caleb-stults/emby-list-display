@@ -7201,6 +7201,20 @@
       "dateAdded": "2025-06-22T20:08:28.0000000Z"
     },
     {
+      "id": "76344",
+      "title": "The Host",
+      "year": 2006,
+      "overview": "A teenage girl is captured by a giant mutated squid-like creature that appears from Seoul's Han River after toxic waste was dumped in it, prompting her family into a frantic search for her.",
+      "poster": "./data/posters/76344.jpg",
+      "imdb": "tt0468492",
+      "genres": [
+        "Horror",
+        "Drama",
+        "Science Fiction"
+      ],
+      "dateAdded": "2026-12-11T19:04:21.0000000Z"
+    },
+    {
       "id": "72646",
       "title": "Hot Fuzz",
       "year": 2007,
@@ -19321,5 +19335,5 @@
       "dateAdded": "2026-01-05T06:15:35.0000000Z"
     }
   ],
-  "lastGenerated": "2026-12-11T02:49:02.457Z"
+  "lastGenerated": "2026-12-12T02:43:22.615Z"
 }
