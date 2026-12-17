@@ -412,6 +412,18 @@
       "dateAdded": "2025-11-24T06:22:03.0000000Z"
     },
     {
+      "id": "76416",
+      "title": "Aftersun",
+      "year": 2022,
+      "overview": "Sophie reflects on the shared joy and private melancholy of a holiday she took with her father twenty years earlier. Memories fill the gaps between camcorder footages as she tries to reconcile the father she knew with the troubled man she didn't.",
+      "poster": "./data/posters/76416.jpg",
+      "imdb": "tt19770238",
+      "genres": [
+        "Drama"
+      ],
+      "dateAdded": "2026-12-17T07:16:33.0000000Z"
+    },
+    {
       "id": "58501",
       "title": "Air Force One",
       "year": 1997,
@@ -15387,6 +15399,20 @@
       "dateAdded": "2023-07-24T04:10:26.0000000Z"
     },
     {
+      "id": "76414",
+      "title": "Spider-Man: Brand New Day",
+      "year": 2026,
+      "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+      "poster": "./data/posters/76414.jpg",
+      "imdb": "tt22084616",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "dateAdded": "2026-12-16T03:51:02.0000000Z"
+    },
+    {
       "id": "573",
       "title": "Spider-Man: Far From Home",
       "year": 2019,
@@ -18164,6 +18190,20 @@
       "dateAdded": "2025-08-14T11:08:06.0000000Z"
     },
     {
+      "id": "76415",
+      "title": "The Zone of Interest",
+      "year": 2023,
+      "overview": "The commandant of Auschwitz, Rudolf Höss, and his wife Hedwig, strive to build a dream life for their family in a house and garden next to the camp.",
+      "poster": "./data/posters/76415.jpg",
+      "imdb": "tt7160372",
+      "genres": [
+        "Drama",
+        "History",
+        "War"
+      ],
+      "dateAdded": "2026-12-17T05:45:44.0000000Z"
+    },
+    {
       "id": "72753",
       "title": "Zootopia",
       "year": 2016,
@@ -19335,5 +19375,5 @@
       "dateAdded": "2026-01-05T06:15:35.0000000Z"
     }
   ],
-  "lastGenerated": "2026-12-16T19:34:53.390Z"
+  "lastGenerated": "2026-12-17T15:58:08.866Z"
 }
