@@ -1493,6 +1493,20 @@
       "dateAdded": "2023-11-11T19:36:40.0000000Z"
     },
     {
+      "id": "76567",
+      "title": "Batman Beyond: Return of the Joker",
+      "year": 2000,
+      "overview": "The Joker is back with a vengeance, and Neo-Gotham's Dark Knight, Terry McGinnis, needs answers as he stands alone to face the old Gotham's most infamous Clown Prince of Crime.",
+      "poster": "./data/posters/76567.jpg",
+      "imdb": "tt0233298",
+      "genres": [
+        "Animation",
+        "Action",
+        "Science Fiction"
+      ],
+      "dateAdded": "2026-12-18T07:53:06.0000000Z"
+    },
+    {
       "id": "58773",
       "title": "Batman: Mask of the Phantasm",
       "year": 1993,
@@ -5781,14 +5795,13 @@
       "id": "35522",
       "title": "The General",
       "year": 1926,
-      "overview": "During America’s Civil War, Union spies steal engineer Johnny Gray's beloved locomotive, 'The General'—with Johnnie's lady love aboard an attached boxcar—and he single-handedly must do all in his power to both get The General back and to rescue Annabelle.",
+      "overview": "During America’s Civil War, Union spies steal engineer Johnnie Gray's beloved locomotive, 'The General'—with Johnnie's lady love aboard an attached boxcar—and he single-handedly must do all in his power to both get The General back and to rescue Annabelle.",
       "poster": "./data/posters/35522.jpg",
       "imdb": "tt0017925",
       "genres": [
         "Comedy",
-        "Action",
-        "Adventure",
-        "War"
+        "War",
+        "Romance"
       ],
       "dateAdded": "2023-11-05T19:23:00.0000000Z"
     },
@@ -5800,9 +5813,8 @@
       "poster": "./data/posters/35521.jpg",
       "imdb": "tt8367814",
       "genres": [
-        "Action",
-        "Crime",
-        "Comedy"
+        "Comedy",
+        "Crime"
       ],
       "dateAdded": "2023-11-05T18:14:24.0000000Z"
     },
@@ -15828,6 +15840,19 @@
       "dateAdded": "2025-04-05T02:43:56.0000000Z"
     },
     {
+      "id": "76568",
+      "title": "Steamboat Bill, Jr.",
+      "year": 1928,
+      "overview": "The just-out-of-college, effete son of a no-nonsense steamboat captain comes to visit his father whom he's not seen since he was a child.",
+      "poster": "./data/posters/76568.jpg",
+      "imdb": "tt0019421",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "dateAdded": "2026-12-24T17:26:30.0000000Z"
+    },
+    {
       "id": "589",
       "title": "Step Brothers",
       "year": 2008,
@@ -18269,6 +18294,26 @@
       "dateAdded": "2026-01-10T19:49:13.0000000Z"
     },
     {
+      "id": "76589",
+      "title": "Batman Beyond",
+      "year": 1999,
+      "overview": "It's been years since Batman was last seen and Bruce Wayne secludes himself away from the resurgence of crime in Gotham. After discovering Bruce's secret identity, troubled teenager Terry McGinnis dons the mantle of Batman. With Bruce supervising him, Terry battles criminals in a futuristic Gotham and brings hope to its citizens.",
+      "poster": "./data/posters/76589.jpg",
+      "imdb": "tt0147746",
+      "genres": [
+        "Science Fiction",
+        "Drama",
+        "Crime",
+        "Children",
+        "Animation",
+        "Adventure",
+        "Action",
+        "Thriller",
+        "Mystery"
+      ],
+      "dateAdded": "2026-12-17T21:08:10.0000000Z"
+    },
+    {
       "id": "58941",
       "title": "Batman: The Animated Series",
       "year": 1992,
@@ -18621,6 +18666,20 @@
         "Comedy"
       ],
       "dateAdded": "2024-02-03T03:36:04.0000000Z"
+    },
+    {
+      "id": "76590",
+      "title": "Heated Rivalry",
+      "year": 2025,
+      "overview": "Shane Hollander and Ilya Rozanov are two of the biggest stars in Major League Hockey, bound by ambition, rivalry, and a magnetic pull neither of them fully understands. What begins as a secret fling between two fresh faced rookies evolves into a years-long journey of love, denial, and self-discovery. Over the next eight years, as they chase glory on the ice, they struggle to navigate their feelings for each other. Torn between the sport they live for and the love they can’t ignore, Shane and Ilya must decide if there’s room in their fiercely competitive world for something as fragile – and powerful – as real love.",
+      "poster": "./data/posters/76590.jpg",
+      "imdb": "tt35495073",
+      "genres": [
+        "Drama",
+        "Sport",
+        "Romance"
+      ],
+      "dateAdded": "2026-12-10T17:25:06.0000000Z"
     },
     {
       "id": "55560",
@@ -19375,5 +19434,5 @@
       "dateAdded": "2026-01-05T06:15:35.0000000Z"
     }
   ],
-  "lastGenerated": "2026-12-25T16:45:23.889Z"
+  "lastGenerated": "2026-12-26T15:49:53.101Z"
 }
