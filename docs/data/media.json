@@ -2488,6 +2488,19 @@
       "dateAdded": "2025-08-23T12:27:07.0000000Z"
     },
     {
+      "id": "77056",
+      "title": "Broadcast News",
+      "year": 1987,
+      "overview": "A high-strung news producer finds herself in a love triangle between a talented but self-doubting reporter and a charming news anchor who embodies the growing trivialization of news that she is determined to fight against.",
+      "poster": "./data/posters/77056.jpg",
+      "imdb": "tt0092699",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "dateAdded": "2026-12-30T02:28:57.0000000Z"
+    },
+    {
       "id": "51666",
       "title": "Brokedown Palace",
       "year": 1999,
@@ -5956,6 +5969,20 @@
       "dateAdded": "2023-11-15T22:51:09.0000000Z"
     },
     {
+      "id": "76755",
+      "title": "Gladiator II",
+      "year": 2024,
+      "overview": "Years after witnessing the death of the revered hero Maximus at the hands of his uncle, Lucius is forced to enter the Colosseum after his home is conquered by the tyrannical Emperors who now lead Rome with an iron fist. With rage in his heart and the future of the Empire at stake, Lucius must look to his past to find strength and honor to return the glory of Rome to its people.",
+      "poster": "./data/posters/76755.jpg",
+      "imdb": "tt9218128",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "dateAdded": "2026-12-29T03:18:37.0000000Z"
+    },
+    {
       "id": "50347",
       "title": "Glass",
       "year": 2019,
@@ -6663,6 +6690,20 @@
       "dateAdded": "2023-11-04T17:41:29.0000000Z"
     },
     {
+      "id": "77057",
+      "title": "Harakiri",
+      "year": 1962,
+      "overview": "Down-on-his-luck veteran Tsugumo Hanshirō enters the courtyard of the prosperous House of Iyi. Unemployed, and with no family, he hopes to find a place to commit seppuku—and a worthy second to deliver the coup de grâce in his suicide ritual. The senior counselor for the Iyi clan questions the ronin’s resolve and integrity, suspecting Hanshirō of seeking charity rather than an honorable end. What follows is a pair of interlocking stories which lay bare the difference between honor and respect, and promises to examine the legendary foundations of the Samurai code.",
+      "poster": "./data/posters/77057.jpg",
+      "imdb": "tt0056058",
+      "genres": [
+        "Action",
+        "Drama",
+        "History"
+      ],
+      "dateAdded": "2026-12-30T02:46:28.0000000Z"
+    },
+    {
       "id": "33963",
       "title": "Harriet",
       "year": 2019,
@@ -6956,6 +6997,21 @@
         "War"
       ],
       "dateAdded": "2025-10-02T02:25:26.0000000Z"
+    },
+    {
+      "id": "77058",
+      "title": "High and Low",
+      "year": 1963,
+      "overview": "A Yokohama shoe executive faces a wrenching choice when kidnappers mistakenly seize his chauffeur’s son but demand the ransom anyway.",
+      "poster": "./data/posters/77058.jpg",
+      "imdb": "tt0057565",
+      "genres": [
+        "Drama",
+        "Crime",
+        "Thriller",
+        "Mystery"
+      ],
+      "dateAdded": "2026-12-30T07:20:44.0000000Z"
     },
     {
       "id": "33517",
@@ -7979,6 +8035,20 @@
         "Romance"
       ],
       "dateAdded": "2026-11-17T08:13:34.0000000Z"
+    },
+    {
+      "id": "76759",
+      "title": "The Irishman",
+      "year": 2019,
+      "overview": "Pennsylvania, 1956. Frank Sheeran, a war veteran of Irish origin who works as a truck driver, accidentally meets mobster Russell Bufalino. Once Frank becomes his trusted man, Bufalino sends him to Chicago with the task of helping Jimmy Hoffa, a powerful union leader related to organized crime, with whom Frank will maintain a close friendship for nearly twenty years.",
+      "poster": "./data/posters/76759.jpg",
+      "imdb": "tt1302006",
+      "genres": [
+        "Crime",
+        "Drama",
+        "History"
+      ],
+      "dateAdded": "2026-12-29T22:25:34.0000000Z"
     },
     {
       "id": "52267",
@@ -11094,6 +11164,20 @@
       "dateAdded": "2023-08-20T23:56:55.0000000Z"
     },
     {
+      "id": "76758",
+      "title": "Moonstruck",
+      "year": 1987,
+      "overview": "37-year-old Italian-American widow Loretta Castorini believes she is unlucky in love, and so accepts a marriage proposal from her boyfriend Johnny, even though she doesn't love him. When she meets his estranged younger brother Ronny, an emotional and passionate man, she finds herself drawn to him. She tries to resist, but Ronny, who blames his brother for the loss of his hand, has no scruples about aggressively pursuing her while Johnny is out of the country. As Loretta falls for Ronny, she learns that she's not the only one in her family with a secret romance.",
+      "poster": "./data/posters/76758.jpg",
+      "imdb": "tt0093565",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "dateAdded": "2026-12-29T18:01:10.0000000Z"
+    },
+    {
       "id": "49515",
       "title": "The Most Reluctant Convert: The Untold Story of C.S. Lewis",
       "year": 2021,
@@ -13538,6 +13622,20 @@
       "dateAdded": "2023-08-14T15:47:42.0000000Z"
     },
     {
+      "id": "77030",
+      "title": "Resident Evil",
+      "year": 2026,
+      "overview": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
+      "poster": "./data/posters/77030.jpg",
+      "imdb": "tt35538033",
+      "genres": [
+        "Horror",
+        "Science Fiction",
+        "Adventure"
+      ],
+      "dateAdded": "2026-12-30T00:47:51.0000000Z"
+    },
+    {
       "id": "615",
       "title": "Resident Evil: Afterlife",
       "year": 2010,
@@ -13635,6 +13733,18 @@
         "Adventure"
       ],
       "dateAdded": "2023-10-30T00:01:50.0000000Z"
+    },
+    {
+      "id": "77059",
+      "title": "The Return of the War Room",
+      "year": 2008,
+      "overview": "Those who played prominent roles in Clinton's 1992 Presidential campaign return to discuss how politics and the media have changed since that time.",
+      "poster": "./data/posters/77059.jpg",
+      "imdb": "tt1314218",
+      "genres": [
+        "Documentary"
+      ],
+      "dateAdded": "2026-12-30T02:07:52.0000000Z"
     },
     {
       "id": "617",
@@ -15244,6 +15354,20 @@
       "dateAdded": "2026-11-21T23:18:32.0000000Z"
     },
     {
+      "id": "76757",
+      "title": "Sorcerer",
+      "year": 1977,
+      "overview": "Four men from different countries flee to an impoverished South American village, Povernir, to hide from their pasts. When an oil well explodes, chaos and barbarism roam the streets. Desperate to leave, they agree to risk their lives to transport several crates of nitroglycerin across treacherous jungle terrain.",
+      "poster": "./data/posters/76757.jpg",
+      "imdb": "tt0076740",
+      "genres": [
+        "Thriller",
+        "Adventure",
+        "Action"
+      ],
+      "dateAdded": "2026-12-29T17:43:44.0000000Z"
+    },
+    {
       "id": "564",
       "title": "Soul",
       "year": 2020,
@@ -15257,6 +15381,19 @@
         "Fantasy"
       ],
       "dateAdded": "2023-07-24T22:50:31.0000000Z"
+    },
+    {
+      "id": "76756",
+      "title": "Sound of Metal",
+      "year": 2020,
+      "overview": "Metal drummer Ruben begins to lose his hearing. When a doctor tells him his condition will worsen, he thinks his career and life is over. His girlfriend Lou checks the former addict into a rehab for the deaf hoping it will prevent a relapse and help him adapt to his new life. After being welcomed and accepted just as he is, Ruben must choose between his new normal and the life he once knew.",
+      "poster": "./data/posters/76756.jpg",
+      "imdb": "tt5363618",
+      "genres": [
+        "Drama",
+        "Music"
+      ],
+      "dateAdded": "2026-12-29T14:40:17.0000000Z"
     },
     {
       "id": "600",
@@ -16889,17 +17026,17 @@
       "dateAdded": "2025-01-12T04:35:23.0000000Z"
     },
     {
-      "id": "51509",
+      "id": "76754",
       "title": "The Tree of Life",
       "year": 2011,
       "overview": "The impressionistic story of a Texas family in the 1950s. The film follows the life journey of the eldest son, Jack, through the innocence of childhood to his disillusioned adult years as he tries to reconcile a complicated relationship with his father. Jack finds himself a lost soul in the modern world, seeking answers to the origins and meaning of life while questioning the existence of faith.",
-      "poster": "./data/posters/51509.jpg",
+      "poster": "./data/posters/76754.jpg",
       "imdb": "tt0478304",
       "genres": [
         "Drama",
         "Fantasy"
       ],
-      "dateAdded": "2024-05-08T23:07:43.0000000Z"
+      "dateAdded": "2026-12-29T05:56:38.0000000Z"
     },
     {
       "id": "72731",
@@ -17475,6 +17612,19 @@
         "War"
       ],
       "dateAdded": "2023-08-17T17:06:24.0000000Z"
+    },
+    {
+      "id": "77060",
+      "title": "The War Room",
+      "year": 1993,
+      "overview": "A behind-the-scenes documentary about the Clinton for President campaign, focusing on the adventures of spin doctors James Carville and George Stephanopoulos.",
+      "poster": "./data/posters/77060.jpg",
+      "imdb": "tt0108515",
+      "genres": [
+        "Documentary",
+        "History"
+      ],
+      "dateAdded": "2026-12-30T02:57:59.0000000Z"
     },
     {
       "id": "72767",
@@ -19434,5 +19584,5 @@
       "dateAdded": "2026-01-05T06:15:35.0000000Z"
     }
   ],
-  "lastGenerated": "2026-12-29T17:29:03.593Z"
+  "lastGenerated": "2026-12-30T20:59:34.005Z"
 }
